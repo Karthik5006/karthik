@@ -1,0 +1,6 @@
+# macOS install requirements for scripts/convert_to_md.py
+# Recommended: Python 3.10+ installed with Homebrew or python.org.
+docling>=2.0.0
+docling-core>=2.0.0
+torch>=2.2.0
+rich>=13.7.0
