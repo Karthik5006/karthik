@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-to-md-docling"
+version = "0.1.0"
+description = "Convert PDFs to Markdown with Docling while removing repeated headers and footers."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "docling>=2.0.0",
+  "docling-core>=2.0.0",
+  "pymupdf>=1.24.0",
+]
+
+[project.scripts]
+pdf-to-md = "pdf_to_md.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
