@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "power-rag-mcp"
+version = "0.1.0"
+description = "Path-based stdio MCP RAG server for PDF text and page-image retrieval with ColPali-style late interaction."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+colpali = ["torch", "colpali-engine", "pymupdf>=1.23", "pillow>=10"]
+fastmcp = ["fastmcp>=2"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+power-rag = "power_rag.cli:main"
+power-rag-mcp = "power_rag.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
