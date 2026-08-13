@@ -1,0 +1,21 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R 4 0 R 5 0 R 6 0 R] /Count 4 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /Contents 7 0 R >> endobj
+4 0 obj << /Type /Page /Parent 2 0 R /Contents 8 0 R >> endobj
+5 0 obj << /Type /Page /Parent 2 0 R /Contents 9 0 R >> endobj
+6 0 obj << /Type /Page /Parent 2 0 R /Contents 10 0 R >> endobj
+7 0 obj << /Length 120 >> stream
+BT /F1 12 Tf 72 720 Td (General purpose registers GPR0 through GPR31 are sixty-four bit registers used by integer instructions.) Tj ET
+endstream endobj
+8 0 obj << /Length 112 >> stream
+BT /F1 12 Tf 72 720 Td (Machine State Register MSR bit fields include privilege, interrupt enable, and endian state controls.) Tj ET
+endstream endobj
+9 0 obj << /Length 96 >> stream
+BT /F1 12 Tf 72 720 Td (Radix MMU and address translation tables are described for virtual memory translation.) Tj ET
+endstream endobj
+10 0 obj << /Length 104 >> stream
+BT /F1 12 Tf 72 720 Td (Prefixed instructions are eight byte instruction forms that extend immediate fields.) Tj ET
+endstream endobj
+trailer << /Root 1 0 R >>
+%%EOF
